@@ -18,7 +18,7 @@ Site no ar: https://ominixjs.github.io/hubfornecedor/
 - Tutoriais: passo a passo para cadastrar produto, criar anúncio, conectar loja, calcular preço e frete e gerenciar pedidos
 - Central de Ajuda: FAQ pesquisável e formulário de contato
 - Comunidade no WhatsApp: botão "Entrar na comunidade no WhatsApp" (link a configurar)
-- Versões / Novidades: changelog do projeto, versão atual no rodapé e no painel
+- Controle de versões: só aqui no README, no GitHub (sem página de versões no site)
 - Endereço de CTE da empresa: só copiar — use este endereço para cálculo de frete e devolução
 - Planos: Básico R$ 49/mês, Profissional R$ 99/mês, Empresarial R$ 199/mês (anual com 20% OFF)
 - Login por perfil: Fornecedor, Cliente e Admin (acessos de demonstração preenchidos)
@@ -44,3 +44,4 @@ GitHub Pages — Deploy from a branch, branch `main`, pasta `/ (raiz)`, HTTPS.
 - **v2.0** — Visual Modelo A (verde/creme) e login por perfil (Fornecedor, Cliente, Admin)
 - **v3.0** — Cursos, Precificador, endereço de CTE e integrações com Bling
 - **v4.0** — Anúncios e gerenciamento (adicionar, editar, pausar, duplicar, excluir) e controle de versões
+- **v4.1** — Sem endereço de repasses; tutorial com fluxo do fornecedor (etiqueta até envio ao marketplace); seção de fornecedores virou catálogo de produtos; versões só no GitHub; avaliações só para o cliente
