@@ -45,3 +45,4 @@ GitHub Pages — Deploy from a branch, branch `main`, pasta `/ (raiz)`, HTTPS.
 - **v3.0** — Cursos, Precificador, endereço de CTE e integrações com Bling
 - **v4.0** — Anúncios e gerenciamento (adicionar, editar, pausar, duplicar, excluir) e controle de versões
 - **v4.1** — Sem endereço de repasses; tutorial com fluxo do fornecedor (etiqueta até envio ao marketplace); seção de fornecedores virou catálogo de produtos; versões só no GitHub; avaliações só para o cliente
+- **v4.2** — Correção de layout no celular: cabeçalho da home com ícones agrupados à direita, sem vão; tabelas rolam dentro do cartão, sem estourar a largura da página nem faixa em branco na borda direita
